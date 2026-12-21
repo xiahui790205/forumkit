@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ForumKit — 为 WordPress 打造的轻量社区论坛</title>
+<meta name="description" content="ForumKit 是一套自包含的 WordPress 论坛插件：版块、主题、嵌套回复、点赞、关注通知、全站搜索、内容审核与后台管理面板，开箱即用无需外部服务。">
+<meta name="theme-color" content="#0f172a">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ============ 导航 ============ -->
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">💬</span>
+      <span class="brand-name">ForumKit</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#features">功能</a>
+      <a href="#showcase">界面</a>
+      <a href="#install">安装</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#download">下载插件</a>
+      <a class="btn btn-primary" href="#install">快速开始</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ Hero ============ -->
+<section class="hero" id="top">
+  <div class="hero-glow"></div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <div class="badge">🚀 版本 1.0.0 · 现已发布</div>
+      <h1>给你的 WordPress<br>加一个<span class="grad">真正的论坛</span></h1>
+      <p class="hero-sub">版块、主题、嵌套回复、点赞、关注通知、全站搜索、内容审核与后台管理面板。自包含设计，不依赖任何外部服务，上传即用。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" href="#download">⬇️ 免费下载</a>
+        <a class="btn btn-ghost btn-lg" href="#install">📖 查看部署指南</a>
+      </div>
+      <div class="hero-meta">
+        <span>✅ GPL-2.0 开源</span>
+        <span>✅ 无需外部数据库</span>
+        <span>✅ 支持 PHP 7.4+</span>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="browser">
+        <div class="browser-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <div class="browser-url">🔒 yoursite.com/forum/</div>
+        </div>
+        <div class="browser-body">
+          <div class="mock-header">
+            <div class="mock-brand"><span>💬</span><strong>社区论坛</strong></div>
+            <div class="mock-nav"><span>版块</span><span>会员</span><span>发新帖</span></div>
+          </div>
+          <div class="mock-hero">
+            <div><strong>社区论坛</strong><small>欢迎来到我们的社区，一起交流分享</small></div>
+            <div class="mock-stats"><b>128</b> 主题 <b>1,204</b> 帖子 <b>86</b> 会员</div>
+          </div>
+          <div class="mock-board"><i>💬</i><div><strong>综合讨论</strong><small>日常闲聊、分享心得、结交朋友的地方</small></div><em>32 主题<br>286 帖子</em></div>
+          <div class="mock-board"><i>💻</i><div><strong>技术与开发</strong><small>编程、工具、运维与经验交流</small></div><em>48 主题<br>512 帖子</em></div>
+          <div class="mock-board"><i>❓</i><div><strong>求助问答</strong><small>遇到问题？在这里提问，大家一起想办法</small></div><em>21 主题<br>180 帖子</em></div>
+        </div>
+      </div>
+      <div class="float-card float-1">👍 <span>点赞 +1</span></div>
+      <div class="float-card float-2">🔔 <span>收到新回复</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 数据条 ============ -->
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat"><strong>6</strong><span>独立数据表</span></div>
+    <div class="stat"><strong>12</strong><span>伪静态路由</span></div>
+    <div class="stat"><strong>0</strong><span>外部依赖</span></div>
+    <div class="stat"><strong>100%</strong><span>开源免费</span></div>
+  </div>
+</section>
+
+<!-- ============ 功能 ============ -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">功能特性</span>
+      <h2>该有的，<span class="grad">一个不少</span></h2>
+      <p>从发帖互动到内容审核，一套插件覆盖社区运营的完整闭环。</p>
+    </div>
+
+    <div class="feature-grid">
+      <article class="feature-card">
+        <div class="feature-icon">📂</div>
+        <h3>灵活的版块体系</h3>
+        <p>后台可视化增删改版块，支持 emoji 图标、描述与排序。删除版块会连带清理其中所有内容。</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">💬</div>
+        <h3>主题与嵌套回复</h3>
+        <p>首帖独立展示、回复单独分页。支持置顶、锁定、编辑、删除，版主可移动主题到其他版块。</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">👍</div>
+        <h3>点赞与关注</h3>
+        <p>一键点赞，无刷新更新。关注主题后，有新回复立即收到站内通知与邮件提醒。</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">🔍</div>
+        <h3>全站搜索</h3>
+        <p>同时检索主题标题、正文与所有帖子内容，快速找到需要的讨论。</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">✍️</div>
+        <h3>Markdown 编辑器</h3>
+        <p>支持标题、粗体、斜体、代码块、引用、列表、链接、图片与 @提及，输入即时渲染。</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">🛡️</div>
+        <h3>内容与权限管理</h3>
+        <p>版主可管理全站内容；普通用户只能编辑删除自己的帖子。所有写入均校验 nonce 与权限。</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3>后台管理面板</h3>
+        <p>概览统计、版块管理、主题管理、论坛设置、一键重置，五个页面掌控全局。</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">📱</div>
+        <h3>响应式与深色模式</h3>
+        <p>移动端友好，自动适配系统深色模式。所有样式以 fk- 前缀隔离，不与主题冲突。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 界面展示 ============ -->
+<section class="section section-alt" id="showcase">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">界面预览</span>
+      <h2>简洁，<span class="grad">但不简陋</span></h2>
+      <p>现代化卡片布局，清晰的信息层级，深浅两套配色自动切换。</p>
+    </div>
+
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-tab="home">论坛首页</button>
+      <button class="tab" data-tab="topic">主题详情</button>
+      <button class="tab" data-tab="admin">后台管理</button>
+    </div>
+
+    <div class="tab-panel active" id="panel-home">
+      <div class="preview-frame">
+        <div class="preview-bar"><span></span><span></span><span></span><em>yoursite.com/forum/</em></div>
+        <div class="preview-content">
+          <div class="p-hero"><div><h4>社区论坛</h4><p>欢迎来到我们的社区论坛，与大家交流分享。</p></div><div class="p-num"><b>12</b>主题 <b>86</b>帖子 <b>24</b>会员</div></div>
+          <h5 class="p-title">版块列表</h5>
+          <div class="p-boards">
+            <div class="p-card"><i>💬</i><div><b>综合讨论</b><small>日常闲聊、分享心得、结交朋友的地方</small><em>最新：欢迎来到社区论坛！</em></div><span>32 主题<br>286 帖子</span></div>
+            <div class="p-card"><i>💻</i><div><b>技术与开发</b><small>编程、工具、运维与经验交流</small><em>最新：如何用 WordPress 搭建论坛</em></div><span>48 主题<br>512 帖子</span></div>
+            <div class="p-card"><i>❓</i><div><b>求助问答</b><small>遇到问题？在这里提问</small><em>最新：固定链接 404 怎么解决？</em></div><span>21 主题<br>180 帖子</span></div>
+            <div class="p-card"><i>📦</i><div><b>资源分享</b><small>优质教程、工具与素材分享</small><em>最新：分享几个实用开发工具</em></div><span>18 主题<br>142 帖子</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="panel-topic">
+      <div class="preview-frame">
+        <div class="preview-bar"><span></span><span></span><span></span><em>yoursite.com/forum/topic/hello/</em></div>
+        <div class="preview-content">
+          <div class="p-crumb">论坛首页 / 综合讨论 / 欢迎来到社区论坛！</div>
+          <div class="p-topic-head"><h4>分享几个实用的 WordPress 开发技巧</h4><div class="p-tags"><span>技术与开发</span><span>浏览 328</span><span>回复 12</span></div></div>
+          <div class="p-post"><aside><div class="p-avatar">A</div><b>admin</b><em>版主</em></aside><main><div class="p-postmeta"><span class="op">楼主</span>2 天前 #1 <span class="p-tools">👍 24 &nbsp; ❝ &nbsp; ✏️</span></div><p><strong>第一点</strong>：使用独立数据表，不要让帖子表膨胀。</p><blockquote>引用一段话</blockquote><ul><li>列表项一</li><li>列表项二</li></ul><pre><code>$sql = "SELECT 1";</code></pre></main></div>
+          <div class="p-reply"><b>发表回复</b><div class="p-textarea">写下你的回复…支持基础 Markdown 语法</div><div class="p-send">发布回复</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="panel-admin">
+      <div class="preview-frame">
+        <div class="preview-bar"><span></span><span></span><span></span><em>yoursite.com/wp-admin/admin.php?page=forumkit</em></div>
+        <div class="preview-content">
+          <div class="p-admin-head"><h4>论坛概览</h4><span>WordPress 后台</span></div>
+          <div class="p-admin-cards"><div><b>128</b><em>主题总数</em></div><div><b>1,204</b><em>帖子总数</em></div><div><b>86</b><em>注册会员</em></div><div><b>4</b><em>版块数量</em></div></div>
+          <table class="p-table"><thead><tr><th>标题</th><th>版块</th><th>作者</th><th>回复</th></tr></thead><tbody><tr><td>分享几个实用的 WordPress 开发技巧</td><td>技术与开发</td><td>admin</td><td>12</td></tr><tr><td>固定链接 404 怎么解决？</td><td>求助问答</td><td>zhang</td><td>8</td></tr><tr><td>资源分享：好用的开发工具合集</td><td>资源分享</td><td>li</td><td>15</td></tr></tbody></table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 安装 ============ -->
+<section class="section" id="install">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">三步上线</span>
+      <h2>部署，<span class="grad">比你想象的简单</span></h2>
+      <p>不需要命令行，不需要配置数据库，不需要任何外部服务。</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-icon">📤</div>
+        <h3>上传插件</h3>
+        <p>WordPress 后台 → 插件 → 安装插件 → 上传插件，选择 <code>forumkit.zip</code>，点击安装并启用。</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-icon">🔗</div>
+        <h3>保存固定链接</h3>
+        <p>进入 设置 → 固定链接，什么都不用改，直接点「保存更改」刷新伪静态规则。</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-icon">🎉</div>
+        <h3>访问论坛</h3>
+        <p>打开 <code>你的域名/forum/</code>，论坛已经就绪。启用时会自动建表并写入默认版块。</p>
+      </div>
+    </div>
+
+    <div class="notice">
+      <strong>💡 提示：</strong>第 2 步不能跳过 —— 这是论坛页面出现 404 的最常见原因。
+      如果需要自定义地址，可以到「论坛 → 设置」修改 URL 前缀，保存时会自动刷新规则。
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section-alt" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">常见问题</span>
+      <h2>你可能想问的<span class="grad">几个问题</span></h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>访问 /forum/ 显示 404 怎么办？</summary>
+        <p>到「设置 → 固定链接」再点一次「保存更改」刷新规则。如果主机是 Nginx 且没有 WordPress 伪静态规则，需要配置 <code>try_files $uri $uri/ /index.php?$args;</code>。</p>
+      </details>
+      <details>
+        <summary>数据存在哪里？需要额外数据库吗？</summary>
+        <p>全部保存在当前 WordPress 数据库的 <code>wp_fk_*</code> 系列表中（共 6 张），不依赖任何外部数据库服务。表前缀会跟随站点的设置自动变化。</p>
+      </details>
+      <details>
+        <summary>想恢复到刚装好的状态怎么办？</summary>
+        <p>后台 → 论坛 → 重置论坛 → 「完全重置」。会清空全部数据、重建默认版块、写入欢迎主题、恢复所有设置为默认值，不需要卸载重装。</p>
+      </details>
+      <details>
+        <summary>可以自定义界面样式吗？</summary>
+        <p>可以。把插件的 <code>templates/forum-page.php</code> 复制到主题的 <code>forumkit/</code> 目录下即可完全接管页面渲染。所有 CSS 类都以 <code>fk-</code> 为前缀，不会与主题冲突。</p>
+      </details>
+      <details>
+        <summary>支持中文主题名吗？URL 会不会乱码？</summary>
+        <p>支持。主题别名会保留中文可读形式，例如 <code>/forum/topic/如何用-wordpress-搭建高性能论坛/</code>，不会出现百分号编码的乱码。</p>
+      </details>
+      <details>
+        <summary>卸载会删除数据吗？</summary>
+        <p>在插件列表点击「删除」会触发卸载脚本，删除所有论坛数据表。若想保留数据，请先「停用」而不要「删除」。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 下载 CTA ============ -->
+<section class="cta" id="download">
+  <div class="container cta-inner">
+    <div class="cta-glow"></div>
+    <div class="badge badge-light">开源 · 免费 · GPL-2.0</div>
+    <h2>现在就给你的站点<br>加一个论坛</h2>
+    <p>41 个文件，70 KB，零外部依赖。下载后直接上传到 WordPress 即可。</p>
+    <div class="cta-actions">
+      <a class="btn btn-light btn-lg" href="forumkit.zip" download>⬇️ 下载 forumkit.zip</a>
+      <a class="btn btn-outline btn-lg" href="DEPLOY.md">📖 部署指南</a>
+    </div>
+    <div class="cta-note">要求：WordPress 6.0+ · PHP 7.4+</div>
+  </div>
+</section>
+
+<!-- ============ 页脚 ============ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand"><span>💬</span><strong>ForumKit</strong><p>为 WordPress 打造的轻量社区论坛插件。</p></div>
+    <div class="footer-links">
+      <div><strong>资源</strong><a href="#features">功能特性</a><a href="#showcase">界面预览</a><a href="#install">安装步骤</a></div>
+      <div><strong>文档</strong><a href="INSTALL.md">插件说明</a><a href="DEPLOY.md">部署指南</a><a href="#faq">常见问题</a></div>
+    </div>
+  </div>
+  <div class="container footer-bottom"><span>© 2026 ForumKit · GPL-2.0-or-later</span><span>Made for WordPress</span></div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
