@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: ForumKit - WordPress 论坛
- * Plugin URI:  https://example.com/forumkit
+ * Plugin URI:  https://xiahui790205.github.io/forumkit
  * Description: 为 WordPress 提供一套轻量、高性能的社区论坛：版块、主题、嵌套回复、点赞、关注通知、全站搜索、内容审核与后台管理面板，开箱即用无需外部服务。
  * Version:     1.0.0
  * Author:      ForumKit
