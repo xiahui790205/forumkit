@@ -30,7 +30,7 @@
       'hero.badge': '🚀 版本 1.0.0 · 現已發布',
       'hero.title': '給你的 WordPress<br>加一個<span class="grad">真正的論壇</span>',
       'hero.sub': '版塊、主題、嵌套回覆、按讚、關注通知、全站搜尋、內容審核與後台管理面板。自包含設計，不依賴任何外部服務，上傳即用。',
-      'hero.download': '⬇️ 免費下載', 'hero.guide': '📖 查看部署指南',
+      'hero.download': '⬇️ 免費下載', 'hero.guide': '📖 查看安裝步驟',
       'hero.meta1': '✅ GPL-2.0 開源', 'hero.meta2': '✅ 無需外部資料庫', 'hero.meta3': '✅ 支援 PHP 7.4+',
       'mock.forumName': '社群論壇', 'mock.boards': '版塊', 'mock.members': '會員', 'mock.newTopic': '發新帖',
       'mock.welcome': '歡迎來到我們的社群，一起交流分享', 'mock.welcomeFull': '歡迎來到我們的社群論壇，與大家交流分享。',
@@ -91,10 +91,10 @@
       'faq.a6': '在外掛列表點擊「刪除」會觸發卸載腳本，刪除所有論壇資料表。若想保留資料，請先「停用」而不要「刪除」。',
       'cta.badge': '開源 · 免費 · GPL-2.0', 'cta.title': '現在就給你的站台<br>加一個論壇',
       'cta.sub': '41 個檔案，70 KB，零外部依賴。下載後直接上傳到 WordPress 即可。',
-      'cta.downloadBtn': '下載 forumkit.zip', 'cta.deployBtn': '部署指南', 'cta.releaseBtn': '跳轉到 Release',
+      'cta.downloadBtn': '下載 forumkit.zip', 'cta.releaseBtn': '跳轉到 Release',
       'cta.note': '需求：WordPress 6.0+ · PHP 7.4+',
       'footer.desc': '為 WordPress 打造的輕量社群論壇外掛。',
-      'footer.resources': '資源', 'footer.docs': '文件', 'footer.installDoc': '外掛說明', 'footer.deployDoc': '部署指南'
+      'footer.resources': '資源', 'footer.docs': '文件', 'footer.installDoc': '外掛說明'
     },
 
     'zh-Hans': {
@@ -103,7 +103,7 @@
       'hero.badge': '🚀 版本 1.0.0 · 现已发布',
       'hero.title': '给你的 WordPress<br>加一个<span class="grad">真正的论坛</span>',
       'hero.sub': '版块、主题、嵌套回复、点赞、关注通知、全站搜索、内容审核与后台管理面板。自包含设计，不依赖任何外部服务，上传即用。',
-      'hero.download': '⬇️ 免费下载', 'hero.guide': '📖 查看部署指南',
+      'hero.download': '⬇️ 免费下载', 'hero.guide': '📖 查看安装步骤',
       'hero.meta1': '✅ GPL-2.0 开源', 'hero.meta2': '✅ 无需外部数据库', 'hero.meta3': '✅ 支持 PHP 7.4+',
       'mock.forumName': '社区论坛', 'mock.boards': '版块', 'mock.members': '会员', 'mock.newTopic': '发新帖',
       'mock.welcome': '欢迎来到我们的社区，一起交流分享', 'mock.welcomeFull': '欢迎来到我们的社区论坛，与大家交流分享。',
@@ -164,10 +164,10 @@
       'faq.a6': '在插件列表点击「删除」会触发卸载脚本，删除所有论坛数据表。若想保留数据，请先「停用」而不要「删除」。',
       'cta.badge': '开源 · 免费 · GPL-2.0', 'cta.title': '现在就给你的站点<br>加一个论坛',
       'cta.sub': '41 个文件，70 KB，零外部依赖。下载后直接上传到 WordPress 即可。',
-      'cta.downloadBtn': '下载 forumkit.zip', 'cta.deployBtn': '部署指南', 'cta.releaseBtn': '跳转到 Release',
+      'cta.downloadBtn': '下载 forumkit.zip', 'cta.releaseBtn': '跳转到 Release',
       'cta.note': '要求：WordPress 6.0+ · PHP 7.4+',
       'footer.desc': '为 WordPress 打造的轻量社区论坛插件。',
-      'footer.resources': '资源', 'footer.docs': '文档', 'footer.installDoc': '插件说明', 'footer.deployDoc': '部署指南'
+      'footer.resources': '资源', 'footer.docs': '文档', 'footer.installDoc': '插件说明'
     },
 
     'en': {
@@ -176,7 +176,7 @@
       'hero.badge': '🚀 Version 1.0.0 · Out Now',
       'hero.title': 'A <span class="grad">real forum</span><br>for your WordPress',
       'hero.sub': 'Boards, topics, nested replies, likes, follow notifications, site-wide search, moderation and an admin panel. Self-contained with zero external services — upload and go.',
-      'hero.download': '⬇️ Download Free', 'hero.guide': '📖 Deployment Guide',
+      'hero.download': '⬇️ Download Free', 'hero.guide': '📖 See Installation',
       'hero.meta1': '✅ GPL-2.0 Open Source', 'hero.meta2': '✅ No External Database', 'hero.meta3': '✅ PHP 7.4+',
       'mock.forumName': 'Community Forum', 'mock.boards': 'Boards', 'mock.members': 'Members', 'mock.newTopic': 'New Topic',
       'mock.welcome': 'Welcome to our community — join the conversation',
@@ -238,10 +238,10 @@
       'faq.a6': 'Clicking "Delete" in the Plugins list triggers the uninstall script and drops all forum tables. To keep your data, choose "Deactivate" instead.',
       'cta.badge': 'Open Source · Free · GPL-2.0', 'cta.title': 'Add a forum to your site<br>today',
       'cta.sub': '41 files, 70 KB, zero external dependencies. Download and upload straight to WordPress.',
-      'cta.downloadBtn': 'Download forumkit.zip', 'cta.deployBtn': 'Deployment Guide', 'cta.releaseBtn': 'View on GitHub Releases',
+      'cta.downloadBtn': 'Download forumkit.zip', 'cta.releaseBtn': 'View on GitHub Releases',
       'cta.note': 'Requires WordPress 6.0+ · PHP 7.4+',
       'footer.desc': 'A lightweight community forum plugin for WordPress.',
-      'footer.resources': 'Resources', 'footer.docs': 'Docs', 'footer.installDoc': 'Plugin Guide', 'footer.deployDoc': 'Deployment'
+      'footer.resources': 'Resources', 'footer.docs': 'Docs', 'footer.installDoc': 'Plugin Guide'
     }
   };
 
