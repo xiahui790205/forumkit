@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ForumKit — 为 WordPress 打造的轻量社区论坛</title>
-<meta name="description" content="ForumKit 是一套自包含的 WordPress 论坛插件：版块、主题、嵌套回复、点赞、关注通知、全站搜索、内容审核与后台管理面板，开箱即用无需外部服务。">
+<title>ForumKit — 為 WordPress 打造的輕量社群論壇</title>
+<meta name="description" content="ForumKit 是一套自包含的 WordPress 論壇外掛：版塊、主題、嵌套回覆、按讚、關注通知、全站搜尋、內容審核與後台管理面板，開箱即用無需外部服務。">
 <meta name="theme-color" content="#0f172a">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<!-- ============ 导航 ============ -->
+<!-- ============ 導航 ============ -->
 <header class="site-header">
   <div class="container nav-inner">
     <a class="brand" href="#top">
@@ -18,16 +18,28 @@
       <span class="brand-name">ForumKit</span>
     </a>
     <nav class="nav-links" id="navLinks">
-      <a href="#features">功能</a>
-      <a href="#showcase">界面</a>
-      <a href="#install">安装</a>
-      <a href="#faq">常见问题</a>
+      <a href="#features" data-i18n="nav.features">功能</a>
+      <a href="#showcase" data-i18n="nav.showcase">介面</a>
+      <a href="#install" data-i18n="nav.install">安裝</a>
+      <a href="#faq" data-i18n="nav.faq">常見問題</a>
     </nav>
-    <div class="nav-actions">
-      <a class="btn btn-ghost" href="#download">下载插件</a>
-      <a class="btn btn-primary" href="#install">快速开始</a>
+    <div class="lang-switch" id="langSwitch">
+      <button type="button" class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language / 語言">
+        <span class="lang-globe">🌐</span>
+        <span id="langCurrent">繁中</span>
+        <span class="lang-caret">▾</span>
+      </button>
+      <div class="lang-menu" id="langMenu" role="listbox">
+        <button type="button" role="option" data-lang="zh-Hant" data-label="繁中">繁體中文</button>
+        <button type="button" role="option" data-lang="zh-Hans" data-label="简中">简体中文</button>
+        <button type="button" role="option" data-lang="en" data-label="EN">English</button>
+      </div>
     </div>
-    <button class="nav-toggle" id="navToggle" aria-label="打开菜单">
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#download" data-i18n="nav.download">下載外掛</a>
+      <a class="btn btn-primary" href="#install" data-i18n="nav.quickstart">快速開始</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="開啟選單" data-i18n-aria="nav.menu">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -38,17 +50,17 @@
   <div class="hero-glow"></div>
   <div class="container hero-inner">
     <div class="hero-copy">
-      <div class="badge">🚀 版本 1.0.0 · 现已发布</div>
-      <h1>给你的 WordPress<br>加一个<span class="grad">真正的论坛</span></h1>
-      <p class="hero-sub">版块、主题、嵌套回复、点赞、关注通知、全站搜索、内容审核与后台管理面板。自包含设计，不依赖任何外部服务，上传即用。</p>
+      <div class="badge" data-i18n="hero.badge">🚀 版本 1.0.0 · 現已發布</div>
+      <h1 data-i18n-html="hero.title">給你的 WordPress<br>加一個<span class="grad">真正的論壇</span></h1>
+      <p class="hero-sub" data-i18n="hero.sub">版塊、主題、嵌套回覆、按讚、關注通知、全站搜尋、內容審核與後台管理面板。自包含設計，不依賴任何外部服務，上傳即用。</p>
       <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="#download">⬇️ 免费下载</a>
-        <a class="btn btn-ghost btn-lg" href="#install">📖 查看部署指南</a>
+        <a class="btn btn-primary btn-lg" href="#download" data-i18n="hero.download">⬇️ 免費下載</a>
+        <a class="btn btn-ghost btn-lg" href="#install" data-i18n="hero.guide">📖 查看部署指南</a>
       </div>
       <div class="hero-meta">
-        <span>✅ GPL-2.0 开源</span>
-        <span>✅ 无需外部数据库</span>
-        <span>✅ 支持 PHP 7.4+</span>
+        <span data-i18n="hero.meta1">✅ GPL-2.0 開源</span>
+        <span data-i18n="hero.meta2">✅ 無需外部資料庫</span>
+        <span data-i18n="hero.meta3">✅ 支援 PHP 7.4+</span>
       </div>
     </div>
 
@@ -60,31 +72,31 @@
         </div>
         <div class="browser-body">
           <div class="mock-header">
-            <div class="mock-brand"><span>💬</span><strong>社区论坛</strong></div>
-            <div class="mock-nav"><span>版块</span><span>会员</span><span>发新帖</span></div>
+            <div class="mock-brand"><span>💬</span><strong data-i18n="mock.forumName">社群論壇</strong></div>
+            <div class="mock-nav"><span data-i18n="mock.boards">版塊</span><span data-i18n="mock.members">會員</span><span data-i18n="mock.newTopic">發新帖</span></div>
           </div>
           <div class="mock-hero">
-            <div><strong>社区论坛</strong><small>欢迎来到我们的社区，一起交流分享</small></div>
-            <div class="mock-stats"><b>128</b> 主题 <b>1,204</b> 帖子 <b>86</b> 会员</div>
+            <div><strong data-i18n="mock.forumName">社群論壇</strong><small data-i18n="mock.welcome">歡迎來到我們的社群，一起交流分享</small></div>
+            <div class="mock-stats"><b>128</b> <span data-i18n="mock.topics">主題</span> <b>1,204</b> <span data-i18n="mock.posts">帖子</span> <b>86</b> <span data-i18n="mock.members">會員</span></div>
           </div>
-          <div class="mock-board"><i>💬</i><div><strong>综合讨论</strong><small>日常闲聊、分享心得、结交朋友的地方</small></div><em>32 主题<br>286 帖子</em></div>
-          <div class="mock-board"><i>💻</i><div><strong>技术与开发</strong><small>编程、工具、运维与经验交流</small></div><em>48 主题<br>512 帖子</em></div>
-          <div class="mock-board"><i>❓</i><div><strong>求助问答</strong><small>遇到问题？在这里提问，大家一起想办法</small></div><em>21 主题<br>180 帖子</em></div>
+          <div class="mock-board"><i>💬</i><div><strong data-i18n="mock.b1title">綜合討論</strong><small data-i18n="mock.b1desc">日常閒聊、分享心得、結交朋友的地方</small></div><em>32 <span data-i18n="mock.topics">主題</span><br>286 <span data-i18n="mock.posts">帖子</span></em></div>
+          <div class="mock-board"><i>💻</i><div><strong data-i18n="mock.b2title">技術與開發</strong><small data-i18n="mock.b2desc">程式、工具、維運與經驗交流</small></div><em>48 <span data-i18n="mock.topics">主題</span><br>512 <span data-i18n="mock.posts">帖子</span></em></div>
+          <div class="mock-board"><i>❓</i><div><strong data-i18n="mock.b3title">求助問答</strong><small data-i18n="mock.b3desc">遇到問題？在這裡提問，大家一起想辦法</small></div><em>21 <span data-i18n="mock.topics">主題</span><br>180 <span data-i18n="mock.posts">帖子</span></em></div>
         </div>
       </div>
-      <div class="float-card float-1">👍 <span>点赞 +1</span></div>
-      <div class="float-card float-2">🔔 <span>收到新回复</span></div>
+      <div class="float-card float-1">👍 <span data-i18n="mock.like">按讚 +1</span></div>
+      <div class="float-card float-2">🔔 <span data-i18n="mock.notify">收到新回覆</span></div>
     </div>
   </div>
 </section>
 
-<!-- ============ 数据条 ============ -->
+<!-- ============ 數據條 ============ -->
 <section class="stats">
   <div class="container stats-grid">
-    <div class="stat"><strong>6</strong><span>独立数据表</span></div>
-    <div class="stat"><strong>12</strong><span>伪静态路由</span></div>
-    <div class="stat"><strong>0</strong><span>外部依赖</span></div>
-    <div class="stat"><strong>100%</strong><span>开源免费</span></div>
+    <div class="stat"><strong>6</strong><span data-i18n="stats.s1">獨立資料表</span></div>
+    <div class="stat"><strong>12</strong><span data-i18n="stats.s2">偽靜態路由</span></div>
+    <div class="stat"><strong>0</strong><span data-i18n="stats.s3">外部依賴</span></div>
+    <div class="stat"><strong>100%</strong><span data-i18n="stats.s4">開源免費</span></div>
   </div>
 </section>
 
@@ -92,82 +104,82 @@
 <section class="section" id="features">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">功能特性</span>
-      <h2>该有的，<span class="grad">一个不少</span></h2>
-      <p>从发帖互动到内容审核，一套插件覆盖社区运营的完整闭环。</p>
+      <span class="eyebrow" data-i18n="features.eyebrow">功能特色</span>
+      <h2 data-i18n-html="features.title">該有的，<span class="grad">一個不少</span></h2>
+      <p data-i18n="features.sub">從發帖互動到內容審核，一套外掛覆蓋社群營運的完整閉環。</p>
     </div>
 
     <div class="feature-grid">
       <article class="feature-card">
         <div class="feature-icon">📂</div>
-        <h3>灵活的版块体系</h3>
-        <p>后台可视化增删改版块，支持 emoji 图标、描述与排序。删除版块会连带清理其中所有内容。</p>
+        <h3 data-i18n="features.f1t">靈活的版塊體系</h3>
+        <p data-i18n="features.f1d">後台視覺化增刪改版塊，支援 emoji 圖示、描述與排序。刪除版塊會連帶清理其中所有內容。</p>
       </article>
       <article class="feature-card">
         <div class="feature-icon">💬</div>
-        <h3>主题与嵌套回复</h3>
-        <p>首帖独立展示、回复单独分页。支持置顶、锁定、编辑、删除，版主可移动主题到其他版块。</p>
+        <h3 data-i18n="features.f2t">主題與嵌套回覆</h3>
+        <p data-i18n="features.f2d">首帖獨立展示、回覆單獨分頁。支援置頂、鎖定、編輯、刪除，版主可移動主題到其他版塊。</p>
       </article>
       <article class="feature-card">
         <div class="feature-icon">👍</div>
-        <h3>点赞与关注</h3>
-        <p>一键点赞，无刷新更新。关注主题后，有新回复立即收到站内通知与邮件提醒。</p>
+        <h3 data-i18n="features.f3t">按讚與關注</h3>
+        <p data-i18n="features.f3d">一鍵按讚，無重新整理更新。關注主題後，有新回覆立即收到站內通知與郵件提醒。</p>
       </article>
       <article class="feature-card">
         <div class="feature-icon">🔍</div>
-        <h3>全站搜索</h3>
-        <p>同时检索主题标题、正文与所有帖子内容，快速找到需要的讨论。</p>
+        <h3 data-i18n="features.f4t">全站搜尋</h3>
+        <p data-i18n="features.f4d">同時檢索主題標題、正文與所有帖子內容，快速找到需要的討論。</p>
       </article>
       <article class="feature-card">
         <div class="feature-icon">✍️</div>
-        <h3>Markdown 编辑器</h3>
-        <p>支持标题、粗体、斜体、代码块、引用、列表、链接、图片与 @提及，输入即时渲染。</p>
+        <h3 data-i18n="features.f5t">Markdown 編輯器</h3>
+        <p data-i18n="features.f5d">支援標題、粗體、斜體、程式碼區塊、引用、清單、連結、圖片與 @提及，輸入即時渲染。</p>
       </article>
       <article class="feature-card">
         <div class="feature-icon">🛡️</div>
-        <h3>内容与权限管理</h3>
-        <p>版主可管理全站内容；普通用户只能编辑删除自己的帖子。所有写入均校验 nonce 与权限。</p>
+        <h3 data-i18n="features.f6t">內容與權限管理</h3>
+        <p data-i18n="features.f6d">版主可管理全站內容；一般使用者只能編輯刪除自己的帖子。所有寫入均驗證 nonce 與權限。</p>
       </article>
       <article class="feature-card">
         <div class="feature-icon">📊</div>
-        <h3>后台管理面板</h3>
-        <p>概览统计、版块管理、主题管理、论坛设置、一键重置，五个页面掌控全局。</p>
+        <h3 data-i18n="features.f7t">後台管理面板</h3>
+        <p data-i18n="features.f7d">概覽統計、版塊管理、主題管理、論壇設定、一鍵重設，五個頁面掌控全局。</p>
       </article>
       <article class="feature-card">
         <div class="feature-icon">📱</div>
-        <h3>响应式与深色模式</h3>
-        <p>移动端友好，自动适配系统深色模式。所有样式以 fk- 前缀隔离，不与主题冲突。</p>
+        <h3 data-i18n="features.f8t">響應式與深色模式</h3>
+        <p data-i18n="features.f8d">行動裝置友善，自動適配系統深色模式。所有樣式以 fk- 前綴隔離，不與主題衝突。</p>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ============ 界面展示 ============ -->
+<!-- ============ 介面展示 ============ -->
 <section class="section section-alt" id="showcase">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">界面预览</span>
-      <h2>简洁，<span class="grad">但不简陋</span></h2>
-      <p>现代化卡片布局，清晰的信息层级，深浅两套配色自动切换。</p>
+      <span class="eyebrow" data-i18n="showcase.eyebrow">介面預覽</span>
+      <h2 data-i18n-html="showcase.title">簡潔，<span class="grad">但不簡陋</span></h2>
+      <p data-i18n="showcase.sub">現代化卡片佈局，清晰的資訊層級，深淺兩套配色自動切換。</p>
     </div>
 
     <div class="tabs" id="tabs">
-      <button class="tab active" data-tab="home">论坛首页</button>
-      <button class="tab" data-tab="topic">主题详情</button>
-      <button class="tab" data-tab="admin">后台管理</button>
+      <button class="tab active" data-tab="home" data-i18n="showcase.tabHome">論壇首頁</button>
+      <button class="tab" data-tab="topic" data-i18n="showcase.tabTopic">主題詳情</button>
+      <button class="tab" data-tab="admin" data-i18n="showcase.tabAdmin">後台管理</button>
     </div>
 
     <div class="tab-panel active" id="panel-home">
       <div class="preview-frame">
         <div class="preview-bar"><span></span><span></span><span></span><em>yoursite.com/forum/</em></div>
         <div class="preview-content">
-          <div class="p-hero"><div><h4>社区论坛</h4><p>欢迎来到我们的社区论坛，与大家交流分享。</p></div><div class="p-num"><b>12</b>主题 <b>86</b>帖子 <b>24</b>会员</div></div>
-          <h5 class="p-title">版块列表</h5>
+          <div class="p-hero"><div><h4 data-i18n="mock.forumName">社群論壇</h4><p data-i18n="mock.welcomeFull">歡迎來到我們的社群論壇，與大家交流分享。</p></div><div class="p-num"><b>12</b><span data-i18n="mock.topics">主題</span> <b>86</b><span data-i18n="mock.posts">帖子</span> <b>24</b><span data-i18n="mock.members">會員</span></div></div>
+          <h5 class="p-title" data-i18n="showcase.boardList">版塊列表</h5>
           <div class="p-boards">
-            <div class="p-card"><i>💬</i><div><b>综合讨论</b><small>日常闲聊、分享心得、结交朋友的地方</small><em>最新：欢迎来到社区论坛！</em></div><span>32 主题<br>286 帖子</span></div>
-            <div class="p-card"><i>💻</i><div><b>技术与开发</b><small>编程、工具、运维与经验交流</small><em>最新：如何用 WordPress 搭建论坛</em></div><span>48 主题<br>512 帖子</span></div>
-            <div class="p-card"><i>❓</i><div><b>求助问答</b><small>遇到问题？在这里提问</small><em>最新：固定链接 404 怎么解决？</em></div><span>21 主题<br>180 帖子</span></div>
-            <div class="p-card"><i>📦</i><div><b>资源分享</b><small>优质教程、工具与素材分享</small><em>最新：分享几个实用开发工具</em></div><span>18 主题<br>142 帖子</span></div>
+            <div class="p-card"><i>💬</i><div><b data-i18n="mock.b1title">綜合討論</b><small data-i18n="mock.b1desc">日常閒聊、分享心得、結交朋友的地方</small><em data-i18n-html="mock.b1latest">最新：歡迎來到社群論壇！</em></div><span>32 <span data-i18n="mock.topics">主題</span><br>286 <span data-i18n="mock.posts">帖子</span></span></div>
+            <div class="p-card"><i>💻</i><div><b data-i18n="mock.b2title">技術與開發</b><small data-i18n="mock.b2desc">程式、工具、維運與經驗交流</small><em data-i18n-html="mock.b2latest">最新：如何用 WordPress 搭建論壇</em></div><span>48 <span data-i18n="mock.topics">主題</span><br>512 <span data-i18n="mock.posts">帖子</span></span></div>
+            <div class="p-card"><i>❓</i><div><b data-i18n="mock.b3title">求助問答</b><small data-i18n="mock.b3desc">遇到問題？在這裡提問</small><em data-i18n-html="mock.b3latest">最新：固定連結 404 怎麼解決？</em></div><span>21 <span data-i18n="mock.topics">主題</span><br>180 <span data-i18n="mock.posts">帖子</span></span></div>
+            <div class="p-card"><i>📦</i><div><b data-i18n="mock.b4title">資源分享</b><small data-i18n="mock.b4desc">優質教程、工具與素材分享</small><em data-i18n-html="mock.b4latest">最新：分享幾個實用開發工具</em></div><span>18 <span data-i18n="mock.topics">主題</span><br>142 <span data-i18n="mock.posts">帖子</span></span></div>
           </div>
         </div>
       </div>
@@ -177,10 +189,10 @@
       <div class="preview-frame">
         <div class="preview-bar"><span></span><span></span><span></span><em>yoursite.com/forum/topic/hello/</em></div>
         <div class="preview-content">
-          <div class="p-crumb">论坛首页 / 综合讨论 / 欢迎来到社区论坛！</div>
-          <div class="p-topic-head"><h4>分享几个实用的 WordPress 开发技巧</h4><div class="p-tags"><span>技术与开发</span><span>浏览 328</span><span>回复 12</span></div></div>
-          <div class="p-post"><aside><div class="p-avatar">A</div><b>admin</b><em>版主</em></aside><main><div class="p-postmeta"><span class="op">楼主</span>2 天前 #1 <span class="p-tools">👍 24 &nbsp; ❝ &nbsp; ✏️</span></div><p><strong>第一点</strong>：使用独立数据表，不要让帖子表膨胀。</p><blockquote>引用一段话</blockquote><ul><li>列表项一</li><li>列表项二</li></ul><pre><code>$sql = "SELECT 1";</code></pre></main></div>
-          <div class="p-reply"><b>发表回复</b><div class="p-textarea">写下你的回复…支持基础 Markdown 语法</div><div class="p-send">发布回复</div></div>
+          <div class="p-crumb" data-i18n="mock.crumb">論壇首頁 / 綜合討論 / 歡迎來到社群論壇！</div>
+          <div class="p-topic-head"><h4 data-i18n="mock.topicTitle">分享幾個實用的 WordPress 開發技巧</h4><div class="p-tags"><span data-i18n="mock.b2title">技術與開發</span><span data-i18n="mock.views">瀏覽 328</span><span data-i18n="mock.replies">回覆 12</span></div></div>
+          <div class="p-post"><aside><div class="p-avatar">A</div><b>admin</b><em data-i18n="mock.mod">版主</em></aside><main><div class="p-postmeta"><span class="op" data-i18n="mock.op">樓主</span><span data-i18n="mock.daysAgo">2 天前</span> #1 <span class="p-tools">👍 24 &nbsp; ❝ &nbsp; ✏️</span></div><p data-i18n-html="mock.postBody"><strong>第一點</strong>：使用獨立資料表，不要讓帖子表膨脹。</p><blockquote data-i18n="mock.quote">引用一段話</blockquote><ul><li data-i18n="mock.li1">清單項一</li><li data-i18n="mock.li2">清單項二</li></ul><pre><code>$sql = "SELECT 1";</code></pre></main></div>
+          <div class="p-reply"><b data-i18n="mock.replyTitle">發表回覆</b><div class="p-textarea" data-i18n="mock.replyPlaceholder">寫下你的回覆…支援基礎 Markdown 語法</div><div class="p-send" data-i18n="mock.send">發布回覆</div></div>
         </div>
       </div>
     </div>
@@ -189,48 +201,48 @@
       <div class="preview-frame">
         <div class="preview-bar"><span></span><span></span><span></span><em>yoursite.com/wp-admin/admin.php?page=forumkit</em></div>
         <div class="preview-content">
-          <div class="p-admin-head"><h4>论坛概览</h4><span>WordPress 后台</span></div>
-          <div class="p-admin-cards"><div><b>128</b><em>主题总数</em></div><div><b>1,204</b><em>帖子总数</em></div><div><b>86</b><em>注册会员</em></div><div><b>4</b><em>版块数量</em></div></div>
-          <table class="p-table"><thead><tr><th>标题</th><th>版块</th><th>作者</th><th>回复</th></tr></thead><tbody><tr><td>分享几个实用的 WordPress 开发技巧</td><td>技术与开发</td><td>admin</td><td>12</td></tr><tr><td>固定链接 404 怎么解决？</td><td>求助问答</td><td>zhang</td><td>8</td></tr><tr><td>资源分享：好用的开发工具合集</td><td>资源分享</td><td>li</td><td>15</td></tr></tbody></table>
+          <div class="p-admin-head"><h4 data-i18n="mock.adminTitle">論壇概覽</h4><span data-i18n="mock.wpAdmin">WordPress 後台</span></div>
+          <div class="p-admin-cards"><div><b>128</b><em data-i18n="mock.totalTopics">主題總數</em></div><div><b>1,204</b><em data-i18n="mock.totalPosts">帖子總數</em></div><div><b>86</b><em data-i18n="mock.totalMembers">註冊會員</em></div><div><b>4</b><em data-i18n="mock.totalBoards">版塊數量</em></div></div>
+          <table class="p-table"><thead><tr><th data-i18n="mock.thTitle">標題</th><th data-i18n="mock.thBoard">版塊</th><th data-i18n="mock.thAuthor">作者</th><th data-i18n="mock.thReplies">回覆</th></tr></thead><tbody><tr><td data-i18n="mock.topicTitle">分享幾個實用的 WordPress 開發技巧</td><td data-i18n="mock.b2title">技術與開發</td><td>admin</td><td>12</td></tr><tr><td data-i18n="mock.row2title">固定連結 404 怎麼解決？</td><td data-i18n="mock.b3title">求助問答</td><td>zhang</td><td>8</td></tr><tr><td data-i18n="mock.row3title">資源分享：好用的開發工具合集</td><td data-i18n="mock.b4title">資源分享</td><td>li</td><td>15</td></tr></tbody></table>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ 安装 ============ -->
+<!-- ============ 安裝 ============ -->
 <section class="section" id="install">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">三步上线</span>
-      <h2>部署，<span class="grad">比你想象的简单</span></h2>
-      <p>不需要命令行，不需要配置数据库，不需要任何外部服务。</p>
+      <span class="eyebrow" data-i18n="install.eyebrow">三步上線</span>
+      <h2 data-i18n-html="install.title">部署，<span class="grad">比你想像的簡單</span></h2>
+      <p data-i18n="install.sub">不需要命令列，不需要設定資料庫，不需要任何外部服務。</p>
     </div>
 
     <div class="steps">
       <div class="step">
         <div class="step-num">01</div>
         <div class="step-icon">📤</div>
-        <h3>上传插件</h3>
-        <p>WordPress 后台 → 插件 → 安装插件 → 上传插件，选择 <code>forumkit.zip</code>，点击安装并启用。</p>
+        <h3 data-i18n="install.s1t">上傳外掛</h3>
+        <p data-i18n-html="install.s1d">WordPress 後台 → 外掛 → 安裝外掛 → 上傳外掛，選擇 <code>forumkit.zip</code>，點擊安裝並啟用。</p>
       </div>
       <div class="step">
         <div class="step-num">02</div>
         <div class="step-icon">🔗</div>
-        <h3>保存固定链接</h3>
-        <p>进入 设置 → 固定链接，什么都不用改，直接点「保存更改」刷新伪静态规则。</p>
+        <h3 data-i18n="install.s2t">儲存固定連結</h3>
+        <p data-i18n="install.s2d">進入 設定 → 固定連結，什麼都不用改，直接點「儲存變更」刷新偽靜態規則。</p>
       </div>
       <div class="step">
         <div class="step-num">03</div>
         <div class="step-icon">🎉</div>
-        <h3>访问论坛</h3>
-        <p>打开 <code>你的域名/forum/</code>，论坛已经就绪。启用时会自动建表并写入默认版块。</p>
+        <h3 data-i18n="install.s3t">存取論壇</h3>
+        <p data-i18n-html="install.s3d">打開 <code>你的網域/forum/</code>，論壇已經就緒。啟用時會自動建表並寫入預設版塊。</p>
       </div>
     </div>
 
-    <div class="notice">
-      <strong>💡 提示：</strong>第 2 步不能跳过 —— 这是论坛页面出现 404 的最常见原因。
-      如果需要自定义地址，可以到「论坛 → 设置」修改 URL 前缀，保存时会自动刷新规则。
+    <div class="notice" data-i18n-html="install.notice">
+      <strong>💡 提示：</strong>第 2 步不能跳過 —— 這是論壇頁面出現 404 的最常見原因。
+      如果需要自訂網址，可以到「論壇 → 設定」修改 URL 前綴，儲存時會自動刷新規則。
     </div>
   </div>
 </section>
@@ -239,65 +251,66 @@
 <section class="section section-alt" id="faq">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">常见问题</span>
-      <h2>你可能想问的<span class="grad">几个问题</span></h2>
+      <span class="eyebrow" data-i18n="faq.eyebrow">常見問題</span>
+      <h2 data-i18n-html="faq.title">你可能想問的<span class="grad">幾個問題</span></h2>
     </div>
     <div class="faq-list">
       <details open>
-        <summary>访问 /forum/ 显示 404 怎么办？</summary>
-        <p>到「设置 → 固定链接」再点一次「保存更改」刷新规则。如果主机是 Nginx 且没有 WordPress 伪静态规则，需要配置 <code>try_files $uri $uri/ /index.php?$args;</code>。</p>
+        <summary data-i18n="faq.q1">存取 /forum/ 顯示 404 怎麼辦？</summary>
+        <p data-i18n-html="faq.a1">到「設定 → 固定連結」再點一次「儲存變更」刷新規則。如果主機是 Nginx 且沒有 WordPress 偽靜態規則，需要設定 <code>try_files $uri $uri/ /index.php?$args;</code>。</p>
       </details>
       <details>
-        <summary>数据存在哪里？需要额外数据库吗？</summary>
-        <p>全部保存在当前 WordPress 数据库的 <code>wp_fk_*</code> 系列表中（共 6 张），不依赖任何外部数据库服务。表前缀会跟随站点的设置自动变化。</p>
+        <summary data-i18n="faq.q2">資料存在哪裡？需要額外資料庫嗎？</summary>
+        <p data-i18n-html="faq.a2">全部儲存在當前 WordPress 資料庫的 <code>wp_fk_*</code> 系列表中（共 6 張），不依賴任何外部資料庫服務。表前綴會跟隨站點的設定自動變化。</p>
       </details>
       <details>
-        <summary>想恢复到刚装好的状态怎么办？</summary>
-        <p>后台 → 论坛 → 重置论坛 → 「完全重置」。会清空全部数据、重建默认版块、写入欢迎主题、恢复所有设置为默认值，不需要卸载重装。</p>
+        <summary data-i18n="faq.q3">想恢復到剛裝好的狀態怎麼辦？</summary>
+        <p data-i18n="faq.a3">後台 → 論壇 → 重設論壇 → 「完全重設」。會清空全部資料、重建預設版塊、寫入歡迎主題、恢復所有設定為預設值，不需要卸載重裝。</p>
       </details>
       <details>
-        <summary>可以自定义界面样式吗？</summary>
-        <p>可以。把插件的 <code>templates/forum-page.php</code> 复制到主题的 <code>forumkit/</code> 目录下即可完全接管页面渲染。所有 CSS 类都以 <code>fk-</code> 为前缀，不会与主题冲突。</p>
+        <summary data-i18n="faq.q4">可以自訂介面樣式嗎？</summary>
+        <p data-i18n-html="faq.a4">可以。把外掛的 <code>templates/forum-page.php</code> 複製到主題的 <code>forumkit/</code> 目錄下即可完全接管頁面渲染。所有 CSS 類別都以 <code>fk-</code> 為前綴，不會與主題衝突。</p>
       </details>
       <details>
-        <summary>支持中文主题名吗？URL 会不会乱码？</summary>
-        <p>支持。主题别名会保留中文可读形式，例如 <code>/forum/topic/如何用-wordpress-搭建高性能论坛/</code>，不会出现百分号编码的乱码。</p>
+        <summary data-i18n="faq.q5">支援中文主題名嗎？網址會不會亂碼？</summary>
+        <p data-i18n-html="faq.a5">支援。主題別名會保留中文可讀形式，例如 <code>/forum/topic/如何用-wordpress-搭建高效能論壇/</code>，不會出現百分號編碼的亂碼。</p>
       </details>
       <details>
-        <summary>卸载会删除数据吗？</summary>
-        <p>在插件列表点击「删除」会触发卸载脚本，删除所有论坛数据表。若想保留数据，请先「停用」而不要「删除」。</p>
+        <summary data-i18n="faq.q6">卸載會刪除資料嗎？</summary>
+        <p data-i18n="faq.a6">在外掛列表點擊「刪除」會觸發卸載腳本，刪除所有論壇資料表。若想保留資料，請先「停用」而不要「刪除」。</p>
       </details>
     </div>
   </div>
 </section>
 
-<!-- ============ 下载 CTA ============ -->
+<!-- ============ 下載 CTA ============ -->
 <section class="cta" id="download">
   <div class="container cta-inner">
     <div class="cta-glow"></div>
-    <div class="badge badge-light">开源 · 免费 · GPL-2.0</div>
-    <h2>现在就给你的站点<br>加一个论坛</h2>
-    <p>41 个文件，70 KB，零外部依赖。下载后直接上传到 WordPress 即可。</p>
+    <div class="badge badge-light" data-i18n="cta.badge">開源 · 免費 · GPL-2.0</div>
+    <h2 data-i18n-html="cta.title">現在就給你的站台<br>加一個論壇</h2>
+    <p data-i18n="cta.sub">41 個檔案，70 KB，零外部依賴。下載後直接上傳到 WordPress 即可。</p>
     <div class="cta-actions">
-      <a class="btn btn-light btn-lg" href="forumkit.zip" download>⬇️ 下载 forumkit.zip</a>
-      <a class="btn btn-outline btn-lg" href="DEPLOY.md">📖 部署指南</a>
+      <a class="btn btn-light btn-lg" href="forumkit.zip" download>⬇️ <span data-i18n="cta.downloadBtn">下載 forumkit.zip</span></a>
+      <a class="btn btn-outline btn-lg" href="DEPLOY.md">📖 <span data-i18n="cta.deployBtn">部署指南</span></a>
     </div>
-    <div class="cta-note">要求：WordPress 6.0+ · PHP 7.4+</div>
+    <div class="cta-note" data-i18n="cta.note">需求：WordPress 6.0+ · PHP 7.4+</div>
   </div>
 </section>
 
-<!-- ============ 页脚 ============ -->
+<!-- ============ 頁腳 ============ -->
 <footer class="site-footer">
   <div class="container footer-inner">
-    <div class="footer-brand"><span>💬</span><strong>ForumKit</strong><p>为 WordPress 打造的轻量社区论坛插件。</p></div>
+    <div class="footer-brand"><span>💬</span><strong>ForumKit</strong><p data-i18n="footer.desc">為 WordPress 打造的輕量社群論壇外掛。</p></div>
     <div class="footer-links">
-      <div><strong>资源</strong><a href="#features">功能特性</a><a href="#showcase">界面预览</a><a href="#install">安装步骤</a></div>
-      <div><strong>文档</strong><a href="INSTALL.md">插件说明</a><a href="DEPLOY.md">部署指南</a><a href="#faq">常见问题</a></div>
+      <div><strong data-i18n="footer.resources">資源</strong><a href="#features" data-i18n="nav.features">功能特色</a><a href="#showcase" data-i18n="showcase.eyebrow">介面預覽</a><a href="#install" data-i18n="install.eyebrow">安裝步驟</a></div>
+      <div><strong data-i18n="footer.docs">文件</strong><a href="INSTALL.md" data-i18n="footer.installDoc">外掛說明</a><a href="DEPLOY.md" data-i18n="footer.deployDoc">部署指南</a><a href="#faq" data-i18n="nav.faq">常見問題</a></div>
     </div>
   </div>
   <div class="container footer-bottom"><span>© 2026 ForumKit · GPL-2.0-or-later</span><span>Made for WordPress</span></div>
 </footer>
 
+<script src="assets/js/i18n.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

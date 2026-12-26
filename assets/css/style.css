@@ -64,14 +64,40 @@ a { color: inherit; text-decoration: none; }
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
 }
-.nav-inner { display: flex; align-items: center; gap: 32px; height: 70px; }
+.nav-inner { display: flex; align-items: center; gap: 22px; height: 70px; }
 .brand { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 780; }
 .brand-mark { font-size: 26px; }
-.nav-links { display: flex; gap: 28px; margin-left: auto; }
-.nav-links a { color: var(--muted); font-size: 14.5px; font-weight: 550; transition: color .18s; }
+.nav-links { display: flex; gap: 24px; margin-left: auto; }
+.nav-links a { color: var(--muted); font-size: 14.5px; font-weight: 550; transition: color .18s; white-space: nowrap; }
 .nav-links a:hover { color: var(--primary); }
 .nav-actions { display: flex; gap: 10px; }
-.nav-toggle { display: none; background: none; border: 0; cursor: pointer; width: 32px; height: 32px; margin-left: auto; }
+
+/* ---------- 语言切换 ---------- */
+.lang-switch { position: relative; }
+.lang-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 12px; border-radius: 9px; border: 1px solid var(--border);
+  background: #fff; color: var(--text); font-size: 13px; font-weight: 600;
+  cursor: pointer; white-space: nowrap; transition: border-color .18s, color .18s;
+}
+.lang-btn:hover { border-color: var(--primary); color: var(--primary); }
+.lang-globe { font-size: 14px; }
+.lang-caret { font-size: 11px; opacity: .65; }
+.lang-menu {
+  display: none; position: absolute; right: 0; top: calc(100% + 8px); z-index: 200;
+  min-width: 140px; padding: 6px; background: #fff; border: 1px solid var(--border);
+  border-radius: 12px; box-shadow: var(--shadow-lg);
+}
+.lang-menu.open { display: block; }
+.lang-menu button {
+  display: block; width: 100%; text-align: left; padding: 9px 12px; border: 0;
+  border-radius: 8px; background: none; color: var(--text); font-size: 13.5px;
+  cursor: pointer; transition: background .15s, color .15s;
+}
+.lang-menu button:hover { background: var(--primary-soft); color: var(--primary-dark); }
+.lang-menu button.selected { background: var(--primary-soft); color: var(--primary-dark); font-weight: 700; }
+
+.nav-toggle { display: none; background: none; border: 0; cursor: pointer; width: 32px; height: 32px; }
 .nav-toggle span { display: block; height: 2px; background: var(--text); margin: 5px 0; border-radius: 2px; }
 
 /* ---------- Hero ---------- */
@@ -128,7 +154,7 @@ a { color: inherit; text-decoration: none; }
   position: absolute; background: #fff; border: 1px solid var(--border); border-radius: 12px;
   padding: 10px 14px; box-shadow: var(--shadow); font-size: 12.5px; display: flex; align-items: center; gap: 8px;
 }
-.float-1 { top: 12%; left: -34px; animation: float 4s ease-in-out infinite; }
+.float-1 { top: 58%; left: -44px; animation: float 4s ease-in-out infinite; }
 .float-2 { bottom: 10%; right: -26px; animation: float 4s ease-in-out infinite 1.4s; }
 @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
 

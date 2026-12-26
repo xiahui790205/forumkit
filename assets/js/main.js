@@ -2,6 +2,11 @@
 (function () {
   'use strict';
 
+  // 多语言初始化
+  if (window.ForumKitI18n) {
+    window.ForumKitI18n.init();
+  }
+
   // 移动端菜单
   var toggle = document.getElementById('navToggle');
   var links = document.getElementById('navLinks');
