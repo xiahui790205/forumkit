@@ -91,7 +91,7 @@
       'faq.a6': '在外掛列表點擊「刪除」會觸發卸載腳本，刪除所有論壇資料表。若想保留資料，請先「停用」而不要「刪除」。',
       'cta.badge': '開源 · 免費 · GPL-2.0', 'cta.title': '現在就給你的站台<br>加一個論壇',
       'cta.sub': '41 個檔案，70 KB，零外部依賴。下載後直接上傳到 WordPress 即可。',
-      'cta.downloadBtn': '下載 forumkit.zip', 'cta.deployBtn': '部署指南',
+      'cta.downloadBtn': '下載 forumkit.zip', 'cta.deployBtn': '部署指南', 'cta.releaseBtn': '跳轉到 Release',
       'cta.note': '需求：WordPress 6.0+ · PHP 7.4+',
       'footer.desc': '為 WordPress 打造的輕量社群論壇外掛。',
       'footer.resources': '資源', 'footer.docs': '文件', 'footer.installDoc': '外掛說明', 'footer.deployDoc': '部署指南'
@@ -164,7 +164,7 @@
       'faq.a6': '在插件列表点击「删除」会触发卸载脚本，删除所有论坛数据表。若想保留数据，请先「停用」而不要「删除」。',
       'cta.badge': '开源 · 免费 · GPL-2.0', 'cta.title': '现在就给你的站点<br>加一个论坛',
       'cta.sub': '41 个文件，70 KB，零外部依赖。下载后直接上传到 WordPress 即可。',
-      'cta.downloadBtn': '下载 forumkit.zip', 'cta.deployBtn': '部署指南',
+      'cta.downloadBtn': '下载 forumkit.zip', 'cta.deployBtn': '部署指南', 'cta.releaseBtn': '跳转到 Release',
       'cta.note': '要求：WordPress 6.0+ · PHP 7.4+',
       'footer.desc': '为 WordPress 打造的轻量社区论坛插件。',
       'footer.resources': '资源', 'footer.docs': '文档', 'footer.installDoc': '插件说明', 'footer.deployDoc': '部署指南'
@@ -238,7 +238,7 @@
       'faq.a6': 'Clicking "Delete" in the Plugins list triggers the uninstall script and drops all forum tables. To keep your data, choose "Deactivate" instead.',
       'cta.badge': 'Open Source · Free · GPL-2.0', 'cta.title': 'Add a forum to your site<br>today',
       'cta.sub': '41 files, 70 KB, zero external dependencies. Download and upload straight to WordPress.',
-      'cta.downloadBtn': 'Download forumkit.zip', 'cta.deployBtn': 'Deployment Guide',
+      'cta.downloadBtn': 'Download forumkit.zip', 'cta.deployBtn': 'Deployment Guide', 'cta.releaseBtn': 'View on GitHub Releases',
       'cta.note': 'Requires WordPress 6.0+ · PHP 7.4+',
       'footer.desc': 'A lightweight community forum plugin for WordPress.',
       'footer.resources': 'Resources', 'footer.docs': 'Docs', 'footer.installDoc': 'Plugin Guide', 'footer.deployDoc': 'Deployment'
