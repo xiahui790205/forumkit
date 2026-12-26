@@ -277,9 +277,11 @@
   }
 
   function normalize(code) {
-    if (code === 'zh-tw' || code === 'zh-hk' || code === 'zh-mo') return 'zh-Hant';
-    if (code === 'zh-cn' || code === 'zh-sg') return 'zh-Hans';
-    return DICT[code] ? code : 'zh-Hant';
+    var c = String(code).toLowerCase();
+    if (c === 'zh-tw' || c === 'zh-hk' || c === 'zh-mo' || c === 'zh-hant') return 'zh-Hant';
+    if (c === 'zh-cn' || c === 'zh-sg' || c === 'zh-hans') return 'zh-Hans';
+    if (c === 'en') return 'en';
+    return 'zh-Hant';
   }
 
   function apply(lang, updateUrl) {
